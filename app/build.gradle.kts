@@ -1,4 +1,5 @@
 
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -21,7 +22,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlinOptions {    kotlinOptions {
+    kotlinOptions {
         jvmTarget = "17"
     }
 }
@@ -29,6 +30,4 @@ android {
 dependencies {
     implementation("androidx.core:core-ktx:1.13.1")
 }
-        jvmTarget = "17"
-    }
-}
+
